@@ -1,0 +1,143 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_kXggeb": {
+      "type": "slideshow",
+      "blocks": {
+        "image_8N86di": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/hf_20260720_223445_1_eb183d78-e762-4df3-a575-a38325b08f4c.png",
+            "mobile_image": "shopify://shop_images/hf_20260720_223445_1_eb183d78-e762-4df3-a575-a38325b08f4c.png",
+            "content_max_width": 780,
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "subheading": "ENDS TONIGHT",
+            "title": "UP TO 60% OFF",
+            "heading_tag": "h2",
+            "button_text": "",
+            "button_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30,
+            "background": "",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_8N86di"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": true,
+        "image_size": "auto",
+        "controls_type": "dots",
+        "transition_type": "fade_with_text",
+        "autoplay": false,
+        "cycle_speed": 6,
+        "background": "#f2f2f2",
+        "background_gradient": ""
+      }
+    },
+    "banner": {
+      "type": "collection-banner",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": true,
+        "show_collection_title": true,
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "collection_title_size": "h1",
+        "image_size": "auto",
+        "image": "shopify://shop_images/hf_20260720_223445_4c000beb-ca45-4872-91d7-b733148f3758_1.png",
+        "mobile_image": "shopify://shop_images/hf_20260720_223445_4c000beb-ca45-4872-91d7-b733148f3758_1.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "featured_product": "",
+        "featured_product_heading": "UP TO 70% OFF",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 14
+      }
+    },
+    "rich_text_QUxfBW": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_RkYgCa": {
+          "type": "subheading",
+          "settings": {
+            "text": "15 YEARS OF BELLAMY LONDON"
+          }
+        },
+        "richtext_VKzJHJ": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>When we opened our boutique, we had one dream — to create a space where every woman felt truly seen. Because of you, that dream grew bigger than we ever imagined. Join our 15 Year Summer Sale with exclusive discounts of up to 70% off.</p>"
+          }
+        },
+        "richtext_CLfi39": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p><strong>10% EXTRA DISCOUNT on 2 items</strong></p><p><strong>15% EXTRA DISCOUNT on 3 items</strong></p><p><strong>20% EXTRA DISCOUNT on 4 items</strong></p>"
+          }
+        },
+        "richtext_fBWfXY": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p><em>*Discounts are applied automatically at checkout & items can be combined from different collections.</em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_RkYgCa",
+        "richtext_VKzJHJ",
+        "richtext_CLfi39",
+        "richtext_fBWfXY"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "products_per_page": 24,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 3,
+        "filter_layout": "sidebar",
+        "show_sort_by": false,
+        "show_filters": false,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "show_empty_filter_values": false,
+        "show_filter_values_count": true,
+        "open_first_filter_group": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_kXggeb",
+    "banner",
+    "rich_text_QUxfBW",
+    "main"
+  ]
+}
